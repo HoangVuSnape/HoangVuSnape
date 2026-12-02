@@ -1,20 +1,77 @@
-#  Hi, I’m Hoang Dinh Quy Vu, Snape <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=280&section=header&text=Hoang%20Dinh%20Quy%20Vu&fontSize=64&fontColor=00FFFF&animation=twinkling&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Vietnamese%20Legal%20LLMs%20%C2%B7%20RAG%20%26%20Agents&descSize=22&descFontColor=FF00FF&descAlignY=63" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Building+intelligent+agents+that+hold+a+real+conversation;Building+RAG+%26+GraphRAG+systems+in+Vietnamese;Learning+Knowledge+Distillation+%26+RL+for+LLMs" alt="Typing SVG"/>
+<br/>
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400"/>
+</div>
 
+## ⌨️ About Me
 
-I'm currently a third-year student at Ton Duc Thang University, majoring in Computer Science. In addition to my undergraduate studies, I am also enrolled in a 4+1 Master's program at the same university.
+- 🎓 CS Master's student at **Ton Duc Thang University**
+- 🔬 Researching **Vietnamese legal LLMs**, knowledge distillation, reinforcement learning and continual learning
+- 🤖 Building **RAG / GraphRAG** systems and AI agents that hold a real conversation
 
-My interests are diverse and include coding, playing the guitar, and singing. I find great joy in exploring the intricacies of music and technology. Currently, I'm delving into the fascinating fields of Natural Language Processing (NLP) and Digital Image Processing. These areas captivate me due to their potential to transform how we interact with technology and understand the world around us. 
+## 🤝 Connect with me
 
-I am passionate about leveraging my skills and knowledge to contribute to innovative projects and continue growing both personally and professionally.
+<p align="center">
+  <a href="https://vu-snape22-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/hoangvusnape/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://huggingface.co/HoangVuSnape"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
+  <a href="https://snape-blog.netlify.app/"><img src="https://img.shields.io/badge/Blog-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+</p>
 
-## 🌐Social media profiles
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100015269051067) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/vu_snape/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v%C5%A9-ho%C3%A0ng-1a9937316/) 
+## 🔧 Arsenal
 
-# 💻Programming languages and tools
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 My GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=HoangVuSnape&theme=radical&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HoangVuSnape&theme=radical&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,mongodb,mysql,sqlite,docker,linux,git,github,vscode&perline=6&theme=dark"/>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=HoangVuSnape&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Qdrant%20%7C%20Milvus%20%7C%20FAISS-DC244C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square"/>
+</p>
+
+## 📡 Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HoangVuSnape&theme=radical" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HoangVuSnape&theme=radical" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HoangVuSnape&theme=radical" height="170"/>
+</p>
+
+## 💥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HoangVuSnape&theme=radical&hide_border=true&background=0d0d0d&ring=00FFFF&fire=FF00FF&currStreakLabel=00FFFF" width="55%"/>
+</p>
+
+## 🚀 Projects
+
+<p align="center">
+  <a href="https://github.com/HoangVuSnape/UNI_HCM_AI">
+    <img src="https://socialify.git.ci/HoangVuSnape/UNI_HCM_AI/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
+  </a>
+  <a href="https://github.com/HoangVuSnape/waku-agent">
+    <img src="https://socialify.git.ci/HoangVuSnape/waku-agent/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/HoangVuSnape/legal-ai-agent">
+    <img src="https://socialify.git.ci/HoangVuSnape/legal-ai-agent/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
+  </a>
+  <a href="https://github.com/HoangVuSnape/ZaloChallenge">
+    <img src="https://socialify.git.ci/HoangVuSnape/ZaloChallenge/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
+  </a>
+</p>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=150&section=footer" width="100%"/>
+</div>
