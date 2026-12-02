@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/HoangVuSnape/HoangVuSnape/blob/main/header.svg?raw=true" width="100%"/>
+<img src="https://cdn.jsdelivr.net/gh/HoangVuSnape/HoangVuSnape@main/header.svg" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Building+intelligent+agents+that+hold+a+real+conversation;Building+RAG+%26+GraphRAG+systems+in+Vietnamese;Learning+Knowledge+Distillation+%26+RL+for+LLMs" alt="Typing SVG"/>
 <br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400"/>
