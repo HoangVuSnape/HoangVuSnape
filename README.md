@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=280&section=header&text=Hoang%20Dinh%20Quy%20Vu&fontSize=64&fontColor=00FFFF&animation=twinkling&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Vietnamese%20Legal%20LLMs%20%C2%B7%20RAG%20%26%20Agents&descSize=22&descFontColor=FF00FF&descAlignY=63" width="100%"/>
+<img src="header.svg" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Building+intelligent+agents+that+hold+a+real+conversation;Building+RAG+%26+GraphRAG+systems+in+Vietnamese;Learning+Knowledge+Distillation+%26+RL+for+LLMs" alt="Typing SVG"/>
 <br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400"/>
