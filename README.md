@@ -55,23 +55,35 @@
 
 ## 🚀 Projects
 
-<p align="center">
-  <a href="https://github.com/HoangVuSnape/UNI_HCM_AI">
-    <img src="https://socialify.git.ci/HoangVuSnape/UNI_HCM_AI/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
-  </a>
-  <a href="https://github.com/HoangVuSnape/waku-agent">
-    <img src="https://socialify.git.ci/HoangVuSnape/waku-agent/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/HoangVuSnape/legal-ai-agent">
-    <img src="https://socialify.git.ci/HoangVuSnape/legal-ai-agent/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
-  </a>
-  <a href="https://github.com/HoangVuSnape/ZaloChallenge">
-    <img src="https://socialify.git.ci/HoangVuSnape/ZaloChallenge/image?theme=Dark&name=1&description=1&language=1&font=Inter&pattern=Plus" width="48%"/>
-  </a>
-</p>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=150&section=footer" width="100%"/>
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏆 <a href="https://github.com/HoangVuSnape/ZaloChallenge">Zalo AI Challenge 2026</a></h3>
+      <sub><b>DataMate track · Offline QA Agent</b></sub>
+      <p>Offline agent answering everyday Vietnamese questions about small shops from raw spreadsheets, CSVs and SQLite. Shipped in ~10 days.</p>
+      <p>⚡ ~3.6 s / question on one RTX 5090<br/>📊 Public leaderboard: <b>0.335</b></p>
+      <img src="https://img.shields.io/badge/Qwen3--8B-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/vLLM-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/DuckDB-555?style=flat-square&logo=duckdb"/>
+      <img src="https://img.shields.io/badge/Docker-555?style=flat-square&logo=docker"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎓 <a href="https://github.com/HoangVuSnape/UNI_HCM_AI">UNI_HCM_AI</a></h3>
+      <sub><b>Multi-Agent RAG Admission Assistant</b></sub>
+      <p>AI admission assistant covering <b>15 universities</b> in Ho Chi Minh City, combining structured retrieval with generative models. Evaluated with RAGAS.</p>
+      <img src="https://img.shields.io/badge/LangGraph-555?style=flat-square&logo=langgraph"/>
+      <img src="https://img.shields.io/badge/RAG-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/RAGAS-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/FastAPI-555?style=flat-square&logo=fastapi"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🩻 <a href="https://github.com/HoangVuSnape/02_Code_DeepLearning">Generative Medical VQA</a></h3>
+      <sub><b>Leakage-Free Diagnostic Audit</b></sub>
+      <p>MD5 pixel-hash audit found the standard VQA-RAD split is <b>99.51% image-leaked</b>. Re-benchmarked compact VLMs on a clean 500-sample set. Only LoRA-adapted Gemma stayed non-trivial.</p>
+      <p>🤗 <a href="https://huggingface.co/VQA-DeepLearning">Hugging Face org</a></p>
+      <img src="https://img.shields.io/badge/PyTorch-555?style=flat-square&logo=pytorch"/>
+      <img src="https://img.shields.io/badge/Gemma_+_LoRA-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/PubMedCLIP-555?style=flat-square"/>
+    </td>
+  </tr>
+</table>
